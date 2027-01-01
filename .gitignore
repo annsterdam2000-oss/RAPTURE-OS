@@ -1,0 +1,30 @@
+# Build output
+/build/
+/dist/
+/out/
+/*.elf
+/*.bin
+/*.iso
+/*.img
+/*.o
+/*.a
+
+# Debugger and emulator output
+*.log
+*.dump
+*.core
+*.qcow2
+*.raw
+
+# Toolchain and generated dependency files
+/toolchain/
+/sysroot/
+*.d
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
