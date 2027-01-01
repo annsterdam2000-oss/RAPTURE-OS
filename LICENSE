@@ -1,0 +1,10 @@
+SPDX-License-Identifier: GPL-3.0-only
+
+RAPTURE OS is licensed under the GNU General Public License, version 3 only.
+
+The complete license text is available from the Free Software Foundation:
+https://www.gnu.org/licenses/gpl-3.0.txt
+
+This file records the project's intended license identifier. Before the first
+public source-code release, include the complete, unmodified GPL-3.0 license
+text in this file (or in COPYING) so recipients receive a copy of the license.
